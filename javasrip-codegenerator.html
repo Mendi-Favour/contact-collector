@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter & Random Code Generator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="counter.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-calculator"></i> Counter & Code Generator</h1>
+            <p class="subtitle">A simple app to count numbers and generate random codes</p>
+        </header>
+        
+        <div class="app-container">
+            <section class="counter-section">
+                <h2 class="section-title"><i class="fas fa-sort-numeric-up-alt"></i> Counter</h2>
+                <div class="counter-display" id="counter">0</div>
+                
+                <div class="buttons">
+                    <button class="btn btn-decrease" id="decrease">
+                        <i class="fas fa-minus"></i> Decrease
+                    </button>
+                    <button class="btn btn-reset" id="reset">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                    <button class="btn btn-increase" id="increase">
+                        <i class="fas fa-plus"></i> Increase
+                    </button>
+                </div>
+                
+                <div class="history">
+                    <h3><i class="fas fa-history"></i> Counter History</h3>
+                    <div class="history-list" id="counterHistory">
+                        <!-- Counter history will appear here -->
+                    </div>
+                </div>
+            </section>
+            
+            <section class="code-section">
+                <h2 class="section-title"><i class="fas fa-code"></i> Random Code Generator</h2>
+                <div class="code-display" id="randomCode">CLICK GENERATE</div>
+                
+                <div class="code-options">
+                    <div class="option-group">
+                        <label for="codeLength">Code Length: <span id="lengthValue">12</span> characters</label>
+                        <input type="range" id="codeLength" min="4" max="32" value="12">
+                    </div>
+                    
+                    <div class="option-group">
+                        <label>Include in code:</label>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="uppercase" checked>
+                            <label for="uppercase">Uppercase Letters (A-Z)</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="lowercase" checked>
+                            <label for="lowercase">Lowercase Letters (a-z)</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="numbers" checked>
+                            <label for="numbers">Numbers (0-9)</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="symbols">
+                            <label for="symbols">Symbols (!@#$%&)</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="btn btn-generate" id="generate">
+                    <i class="fas fa-random"></i> Generate Random Code
+                </button>
+                
+                <div class="history">
+                    <h3><i class="fas fa-history"></i> Generated Codes</h3>
+                    <div class="history-list" id="codeHistory">
+                        <!-- Code history will appear here -->
+                    </div>
+                </div>
+            </section>
+        </div>
+<script src="javasrip-codegenerator .js"></script>
+    
+</body>
+</h
